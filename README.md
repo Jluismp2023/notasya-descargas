@@ -26,7 +26,7 @@ Disponible gratis en **[Google Play](https://play.google.com/store/apps/details?
 
 ## Anuncios
 
-La versión gratuita muestra un banner pequeño de publicidad de [Google AdMob](https://admob.google.com) al final de la lista de notas, y nunca dentro de una nota. Se pueden desactivar en Ajustes.
+La versión gratuita muestra un banner pequeño de publicidad de [Google AdMob](https://admob.google.com) al final de la lista de notas, y nunca dentro de una nota.
 
 ## Privacidad
 
