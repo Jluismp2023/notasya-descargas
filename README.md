@@ -18,7 +18,7 @@ NotasYa es una app de notas para Android, pensada para anotar sin vueltas y enco
 - **Archivo y papelera.** Archiva lo que no usas a diario. Lo que mandas a la papelera se puede recuperar durante 30 días.
 - **Modo claro y oscuro,** o el mismo del celular, y tamaño de letra a tu gusto.
 - **Enlaces, correos y teléfonos** que se pueden tocar dentro de la nota.
-- **Se guardan en tu celular.** Las notas no se envían a ningún servidor.
+- **Se guardan en tu celular.** Si quieres, conecta tu cuenta de Google y recupéralas en otro celular.
 
 ## Descarga
 

@@ -34,19 +34,20 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
 
 <main class="wrap">
 <h1>Política de privacidad</h1>
-<p class="fecha">Última actualización: 8 de noviembre de 2026</p>
+<p class="fecha">Última actualización: 22 de diciembre de 2026</p>
 
 <p>NotasYa es una app de notas para Android, desarrollada por Jluismp2023, desarrollador independiente. Aquí se explica qué datos maneja la app y qué hace la publicidad que muestra. Si algo no queda claro, escríbeme al final de la página.</p>
 
-<h2>1. Tus notas se quedan en tu celular</h2>
+<h2>1. Dónde se guardan tus notas</h2>
 <p>NotasYa guarda en una base de datos dentro de tu celular:</p>
 <ul>
 <li>el título, el texto, el color y las fechas de tus notas, y si están archivadas o en la papelera;</li>
 <li>tus ajustes (tema, tamaño de letra, orden y vista de la lista);</li>
 <li>tu historial de búsquedas.</li>
 </ul>
-<p>Nada de esto se envía al desarrollador ni a ningún servidor de NotasYa, y yo no puedo verlo. No hay cuentas ni registro: la app no te pide nombre, correo ni teléfono. Tampoco usa tu ubicación, tus contactos, la cámara ni el micrófono.</p>
-<p>Si desinstalas la app, o borras sus datos desde los ajustes de Android, tus notas se eliminan del celular y no se pueden recuperar.</p>
+<p>Nada de esto se envía al desarrollador ni a ningún servidor de NotasYa, y yo no puedo verlo. Puedes usar la app sin cuenta ni registro. Conectar tu cuenta de Google es opcional y se explica en el punto 3. Tampoco usa tu ubicación, tus contactos, la cámara ni el micrófono.</p>
+<p>Si desinstalas la app, o borras sus datos desde los ajustes de Android, tus notas se eliminan del celular. Solo podrás recuperarlas si conectaste tu cuenta de Google, si las exportaste a un archivo o si Android guardó una copia.</p>
+<p>Si tienes activada la copia de seguridad de Android, Google puede incluir los datos de NotasYa en la copia de tu celular. Eso lo controlas en los ajustes de Android, no en la app.</p>
 
 <h2>2. Publicidad</h2>
 <p>La versión gratuita muestra un banner pequeño al final de la lista de notas, nunca dentro de una nota. La publicidad la entrega <strong>Google AdMob</strong>, el servicio de anuncios de Google, que se integra en la app como una librería (Google Mobile Ads SDK).</p>
@@ -64,8 +65,17 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
 <p>Al incluir la librería de AdMob, la app declara estos permisos de Android: acceso a internet, estado de la red, identificador de publicidad y las funciones de privacidad de anuncios de Android (atribución y temas de anuncios).</p>
 <p>Android te permite restablecer o eliminar el identificador de publicidad desde los ajustes de privacidad del celular.</p>
 
-<h2>3. Sincronización</h2>
-<p>Esta versión no sincroniza tus notas con ningún servicio. Si en el futuro se agrega la sincronización con Google Drive, esta política se actualizará antes de activarla y se explicará dónde se guardan las notas.</p>
+<h2>3. Sincronización con tu cuenta de Google</h2>
+<p>Desde la versión 1.2.0 puedes conectar tu cuenta de Google para que tus notas vuelvan al instalar la app en otro celular. Es opcional: si no la conectas, la app no envía tus notas a Google Drive.</p>
+<ul>
+<li><strong>Qué se guarda:</strong> el título, el texto, el color, las fechas y el estado de tus notas (incluidas las archivadas y las de la papelera), y el registro de las que borraste, para borrarlas también en tus otros celulares.</li>
+<li><strong>Dónde:</strong> en una carpeta privada que Google Drive reserva para NotasYa dentro de tu propia cuenta. La información viaja cifrada (HTTPS) entre tu celular y Google. El desarrollador no la recibe ni puede verla.</li>
+<li><strong>Qué permiso pide:</strong> solo el de esa carpeta privada (<code>drive.appdata</code>). NotasYa no puede ver tus demás archivos de Drive, tu correo ni tus contactos.</li>
+<li><strong>Datos de tu cuenta:</strong> la app recibe de Google tu nombre y tu correo, y los usa únicamente para mostrarte qué cuenta está conectada.</li>
+</ul>
+<p>Los datos obtenidos de Google no se usan para publicidad, no se venden y no se entregan a terceros. El uso de esa información cumple la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos del Usuario de los Servicios de las API de Google</a>, incluidos los requisitos de uso limitado.</p>
+<p>Puedes desconectar la cuenta o borrar la copia cuando quieras desde <strong>Sincronización en línea → Cerrar sesión</strong> o <strong>Borrar la copia de Google</strong>.</p>
+<p>Si usas <strong>Exportar notas</strong>, la app crea un archivo sin cifrar y tú eliges dónde guardarlo o a quién enviarlo.</p>
 
 <h2>4. Seguridad</h2>
 <div class="aviso">
@@ -79,6 +89,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
 <h2>6. Borrar tus datos</h2>
 <ul>
 <li><strong>Tus notas:</strong> desinstala la app o borra sus datos desde los ajustes de Android. También puedes mandar una nota a la papelera y vaciarla desde la app.</li>
+<li><strong>La copia en Google Drive:</strong> en la app, <strong>Sincronización en línea → Borrar la copia de Google</strong>. Si ya no tienes la app, en Google Drive desde la web: Configuración → Administrar apps → NotasYa → Borrar datos ocultos de la app. También puedes quitarle el acceso en <a href="https://myaccount.google.com/connections">tu cuenta de Google</a>.</li>
 <li><strong>Datos de publicidad:</strong> restablece o elimina el identificador de publicidad en los ajustes de Android. Puedes revisar y controlar la publicidad personalizada de Google en <a href="https://myadcenter.google.com/">Mi Centro de anuncios</a>.</li>
 </ul>
 
