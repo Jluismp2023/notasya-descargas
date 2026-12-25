@@ -13,6 +13,7 @@ NotasYa es una app de notas para Android, pensada para anotar sin vueltas y enco
 
 - **Notas de colores.** Cada nota tiene su color, y puedes ordenarlas por color, por fecha de modificación, por fecha de creación o por título.
 - **Título opcional.** Si no le pones título, la nota usa su primera línea.
+- **Notas con contraseña.** Protege las que quieras con una clave general y tu huella, o con una contraseña propia.
 - **Cuatro vistas de la lista:** lista, detalles, retícula y retícula grande.
 - **Búsqueda rápida.** Encuentra tus notas sin importar las tildes ni las mayúsculas, y guarda tu historial de búsquedas.
 - **Archivo y papelera.** Archiva lo que no usas a diario. Lo que mandas a la papelera se puede recuperar durante 30 días.
